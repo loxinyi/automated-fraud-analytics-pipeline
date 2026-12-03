@@ -70,15 +70,21 @@ Partial months are identified using the available transaction dates to avoid mis
 
 ![Prefect Workflow](screenshots/prefect_flow.png)
 
-Prefect was used to automate the execution of the analytics and visualisation tasks.
+Prefect was used to automate the fraud analytics and visualisation workflow through two dependent tasks:
 
-The workflow ensures that data analysis is completed before the visualisations are generated, reducing the need to execute individual scripts manually.
+1. Run Fraud Analytics Queries
+2. Generate Fraud Visualisations
 
-### Pipeline Execution
+The pipeline ensures that the analytics task is completed before the visualisation task begins.
 
-![Successful Pipeline Execution](screenshots/prefect_successful_run.png)
+### Execution Results
 
-The pipeline was tested to verify database connectivity, task execution and successful generation of analytical outputs.
+- **Pipeline status:** Completed
+- **Execution duration:** 1 minute 6 seconds
+- **Total tasks:** 2
+- **Successful tasks:** 2
+
+The successful execution demonstrates the ability to automate a multi-step analytics workflow, reducing manual intervention and improving reporting consistency.
 
 ## Business Value
 
